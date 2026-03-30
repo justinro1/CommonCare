@@ -1,0 +1,1563 @@
+{
+  "summary": {
+    "total": 166,
+    "ok_like": 151,
+    "hard_fail": 15,
+    "status_buckets": {
+      "403": 17,
+      "200": 116,
+      "error": 15,
+      "404": 16,
+      "429": 1,
+      "412": 1
+    },
+    "by_type": {
+      "clinic": {
+        "total": 26,
+        "ok_like": 25,
+        "hard_fail": 1
+      },
+      "pharma": {
+        "total": 37,
+        "ok_like": 28,
+        "hard_fail": 9
+      },
+      "generic": {
+        "total": 25,
+        "ok_like": 23,
+        "hard_fail": 2
+      },
+      "alt": {
+        "total": 15,
+        "ok_like": 15,
+        "hard_fail": 0
+      },
+      "state": {
+        "total": 27,
+        "ok_like": 25,
+        "hard_fail": 2
+      },
+      "emergency": {
+        "total": 18,
+        "ok_like": 18,
+        "hard_fail": 0
+      },
+      "mental": {
+        "total": 18,
+        "ok_like": 17,
+        "hard_fail": 1
+      }
+    }
+  },
+  "results": [
+    {
+      "id": 1,
+      "type": "clinic",
+      "name": "NAFC \u2014 Free & Charitable Clinics",
+      "url": "https://nafcclinics.org",
+      "status": 403,
+      "final_url": "https://nafcclinics.org",
+      "ok": true
+    },
+    {
+      "id": 2,
+      "type": "clinic",
+      "name": "Federally Qualified Health Centers (FQHC)",
+      "url": "https://findahealthcenter.hrsa.gov",
+      "status": 200,
+      "final_url": "https://findahealthcenter.hrsa.gov",
+      "ok": true
+    },
+    {
+      "id": 3,
+      "type": "clinic",
+      "name": "M\u00e9decins Sans Fronti\u00e8res (MSF)",
+      "url": "https://www.msf.org",
+      "status": 403,
+      "final_url": "https://www.msf.org",
+      "ok": true
+    },
+    {
+      "id": 4,
+      "type": "clinic",
+      "name": "Remote Area Medical (RAM)",
+      "url": "https://www.ramusa.org",
+      "status": 200,
+      "final_url": "https://www.ramusa.org",
+      "ok": true
+    },
+    {
+      "id": 5,
+      "type": "clinic",
+      "name": "Partners in Health (PIH)",
+      "url": "https://www.pih.org",
+      "status": 200,
+      "final_url": "https://www.pih.org",
+      "ok": true
+    },
+    {
+      "id": 6,
+      "type": "clinic",
+      "name": "International Red Cross (ICRC) \u2014 Health",
+      "url": "https://www.icrc.org/en/what-we-do/health",
+      "status": 200,
+      "final_url": "https://www.icrc.org/en/what-we-do/health",
+      "ok": true
+    },
+    {
+      "id": 7,
+      "type": "clinic",
+      "name": "MedShare \u2014 Medical Supply Redistribution",
+      "url": "https://www.medshare.org",
+      "status": 200,
+      "final_url": "https://www.medshare.org",
+      "ok": true
+    },
+    {
+      "id": 8,
+      "type": "clinic",
+      "name": "International Medical Relief (IMR)",
+      "url": "https://internationalmedicalrelief.org",
+      "status": 200,
+      "final_url": "https://internationalmedicalrelief.org",
+      "ok": true
+    },
+    {
+      "id": 9,
+      "type": "clinic",
+      "name": "VillageReach",
+      "url": "https://www.villagereach.org",
+      "status": 200,
+      "final_url": "https://www.villagereach.org",
+      "ok": true
+    },
+    {
+      "id": 10,
+      "type": "clinic",
+      "name": "Heal the World Foundation",
+      "url": "https://www.healtheworld.org",
+      "status": 200,
+      "final_url": "https://www.healtheworld.org",
+      "ok": true
+    },
+    {
+      "id": 11,
+      "type": "clinic",
+      "name": "Direct Relief",
+      "url": "https://www.directrelief.org",
+      "status": 200,
+      "final_url": "https://www.directrelief.org",
+      "ok": true
+    },
+    {
+      "id": 12,
+      "type": "clinic",
+      "name": "Dispensary of Hope",
+      "url": "https://dispensaryofhope.org",
+      "status": 200,
+      "final_url": "https://www.dispensaryofhope.org/",
+      "ok": true
+    },
+    {
+      "id": 13,
+      "type": "clinic",
+      "name": "Association of Clinicians for the Underserved (ACU)",
+      "url": "https://www.clinicians.org",
+      "status": 200,
+      "final_url": "https://clinicians.org/",
+      "ok": true
+    },
+    {
+      "id": 14,
+      "type": "clinic",
+      "name": "Hope Worldwide",
+      "url": "https://hopeww.org",
+      "status": 200,
+      "final_url": "https://www.hopeww.org/",
+      "ok": true
+    },
+    {
+      "id": 15,
+      "type": "clinic",
+      "name": "University of California Free Clinics",
+      "url": "https://www.ucsfhealth.org/clinics",
+      "status": 200,
+      "final_url": "https://www.ucsfhealth.org/care/results?typeahead=query&filter=content_type%3AMedical+Services&page=1",
+      "ok": true
+    },
+    {
+      "id": 20,
+      "type": "pharma",
+      "name": "NeedyMeds",
+      "url": "https://www.needymeds.org",
+      "status": 200,
+      "final_url": "https://www.needymeds.org",
+      "ok": true
+    },
+    {
+      "id": 21,
+      "type": "pharma",
+      "name": "Partnership for Prescription Assistance (PPA)",
+      "url": "https://www.pparx.org",
+      "status": null,
+      "final_url": "https://www.pparx.org",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "id": 22,
+      "type": "pharma",
+      "name": "RxAssist",
+      "url": "https://www.rxassist.org",
+      "status": 200,
+      "final_url": "https://www.rxassist.org",
+      "ok": true
+    },
+    {
+      "id": 23,
+      "type": "pharma",
+      "name": "PhRMA Medicine Assistance Tool (MAT)",
+      "url": "https://www.mat.org",
+      "status": null,
+      "final_url": "https://www.mat.org",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "id": 24,
+      "type": "pharma",
+      "name": "Pfizer RxPathways",
+      "url": "https://www.pfizerrxpathways.com",
+      "status": 200,
+      "final_url": "https://www.pfizerrxpathways.com",
+      "ok": true
+    },
+    {
+      "id": 25,
+      "type": "pharma",
+      "name": "myAbbVie Assist",
+      "url": "https://www.abbvie.com/patients/patient-support/patient-assistance.html",
+      "status": 403,
+      "final_url": "https://www.abbvie.com/patients/patient-support/patient-assistance.html",
+      "ok": true
+    },
+    {
+      "id": 26,
+      "type": "pharma",
+      "name": "Johnson & Johnson Patient Assistance (JJPAF)",
+      "url": "https://www.jjpaf.org",
+      "status": null,
+      "final_url": "https://www.jjpaf.org",
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "id": 27,
+      "type": "pharma",
+      "name": "Novo Nordisk Patient Assistance Program",
+      "url": "https://www.novocare.com/diabetes/help-with-costs/pap.html",
+      "status": 200,
+      "final_url": "https://www.novocare.com/diabetes/help-with-costs/pap.html",
+      "ok": true
+    },
+    {
+      "id": 28,
+      "type": "pharma",
+      "name": "Boehringer Ingelheim Cares Foundation",
+      "url": "https://www.boehringer-ingelheim.com/us/about-us/sustainable-development/our-commitment/boehringer-cares-patient-assistance-portal",
+      "status": 200,
+      "final_url": "https://www.boehringer-ingelheim.com/us/about-us/sustainable-development/our-commitment/boehringer-cares-patient-assistance-portal",
+      "ok": true
+    },
+    {
+      "id": 29,
+      "type": "pharma",
+      "name": "AstraZeneca AZ&Me",
+      "url": "https://www.astrazeneca-us.com/medicines/Affordability.html",
+      "status": 200,
+      "final_url": "https://www.astrazeneca-us.com/medicines/Affordability.html",
+      "ok": true
+    },
+    {
+      "id": 30,
+      "type": "pharma",
+      "name": "Genentech Access Solutions",
+      "url": "https://www.gene.com/patients",
+      "status": 200,
+      "final_url": "https://www.gene.com/patients",
+      "ok": true
+    },
+    {
+      "id": 31,
+      "type": "pharma",
+      "name": "Bristol Myers Squibb Patient Assistance",
+      "url": "https://www.bms.com/patient-and-caregiver-resources",
+      "status": 404,
+      "final_url": "https://www.bms.com/patient-and-caregiver-resources.html",
+      "ok": true
+    },
+    {
+      "id": 32,
+      "type": "pharma",
+      "name": "Merck Patient Assistance Program",
+      "url": "https://www.merck.com/patient-and-caregiver-resources",
+      "status": 404,
+      "final_url": "https://www.merck.com/patient-and-caregiver-resources",
+      "ok": true
+    },
+    {
+      "id": 33,
+      "type": "pharma",
+      "name": "Eli Lilly Insulin Value Program",
+      "url": "https://insulinaffordability.com",
+      "status": null,
+      "final_url": "https://insulinaffordability.com",
+      "ok": false,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1129)>"
+    },
+    {
+      "id": 34,
+      "type": "pharma",
+      "name": "Sanofi Patient Connection",
+      "url": "https://www.sanofi.com/en/patients-and-caregivers",
+      "status": 404,
+      "final_url": "https://www.sanofi.com/en/patients-and-caregivers",
+      "ok": true
+    },
+    {
+      "id": 35,
+      "type": "pharma",
+      "name": "Teva Cares Foundation",
+      "url": "https://www.tevacares.org",
+      "status": 200,
+      "final_url": "https://www.tevacares.org",
+      "ok": true
+    },
+    {
+      "id": 36,
+      "type": "pharma",
+      "name": "Gilead Advancing Access",
+      "url": "https://www.gileadadvancingaccess.com",
+      "status": 200,
+      "final_url": "https://www.gileadadvancingaccess.com",
+      "ok": true
+    },
+    {
+      "id": 37,
+      "type": "pharma",
+      "name": "GSK for You",
+      "url": "https://us.gsk.com/en-us/medicines-and-vaccines/patient-assistance-programs/",
+      "status": 200,
+      "final_url": "https://us.gsk.com/en-us/medicines-and-vaccines/patient-assistance-programs/",
+      "ok": true
+    },
+    {
+      "id": 38,
+      "type": "pharma",
+      "name": "Amgen Safety Net Foundation",
+      "url": "https://www.amgensupportivecare.com",
+      "status": null,
+      "final_url": "https://www.amgensupportivecare.com",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "id": 39,
+      "type": "pharma",
+      "name": "Novartis Patient Assistance Foundation",
+      "url": "https://www.pharma.us.novartis.com/patients/patient-assistance",
+      "status": 404,
+      "final_url": "https://www.novartis.com/us-en/patients/patient-assistance",
+      "ok": true
+    },
+    {
+      "id": 40,
+      "type": "pharma",
+      "name": "Biogen Patient Assistance",
+      "url": "https://www.biogen.com/patient-support",
+      "status": 404,
+      "final_url": "https://www.biogen.com/patient-support",
+      "ok": true
+    },
+    {
+      "id": 41,
+      "type": "pharma",
+      "name": "Roche/Genentech Patient Assistance",
+      "url": "https://www.roche.com/sustainability/access-to-healthcare/patient-assistance",
+      "status": 404,
+      "final_url": "https://www.roche.com/sustainability/access-to-healthcare/patient-assistance",
+      "ok": true
+    },
+    {
+      "id": 42,
+      "type": "pharma",
+      "name": "Takeda Helps",
+      "url": "https://www.takeda.com/en-us/patients/patient-assistance/",
+      "status": 404,
+      "final_url": "https://www.takeda.com/en-us/patients/patient-assistance/",
+      "ok": true
+    },
+    {
+      "id": 43,
+      "type": "pharma",
+      "name": "BenefitsCheckUp (NCOA)",
+      "url": "https://www.benefitscheckup.org",
+      "status": 200,
+      "final_url": "https://benefitscheckup.org:443/",
+      "ok": true
+    },
+    {
+      "id": 44,
+      "type": "pharma",
+      "name": "RxHope",
+      "url": "https://www.rxhope.com",
+      "status": 200,
+      "final_url": "https://www.rxhope.com",
+      "ok": true
+    },
+    {
+      "id": 45,
+      "type": "pharma",
+      "name": "PAN Foundation \u2014 Co-Pay Assistance",
+      "url": "https://www.panfoundation.org",
+      "status": 200,
+      "final_url": "https://www.panfoundation.org",
+      "ok": true
+    },
+    {
+      "id": 50,
+      "type": "generic",
+      "name": "GoodRx",
+      "url": "https://www.goodrx.com",
+      "status": 200,
+      "final_url": "https://www.goodrx.com",
+      "ok": true
+    },
+    {
+      "id": 51,
+      "type": "generic",
+      "name": "Cost Plus Drugs (Mark Cuban)",
+      "url": "https://costplusdrugs.com",
+      "status": 200,
+      "final_url": "https://www.costplusdrugs.com/",
+      "ok": true
+    },
+    {
+      "id": 52,
+      "type": "generic",
+      "name": "Blink Health",
+      "url": "https://www.blinkhealth.com",
+      "status": 200,
+      "final_url": "https://www.blinkhealth.com",
+      "ok": true
+    },
+    {
+      "id": 53,
+      "type": "generic",
+      "name": "SingleCare",
+      "url": "https://www.singlecare.com",
+      "status": 200,
+      "final_url": "https://www.singlecare.com",
+      "ok": true
+    },
+    {
+      "id": 54,
+      "type": "generic",
+      "name": "Walmart Pharmacy \u2014 $4 Generics",
+      "url": "https://www.walmart.com/pharmacy/rxcare",
+      "status": 200,
+      "final_url": "https://www.walmart.com/cp/pharmacy/5431",
+      "ok": true
+    },
+    {
+      "id": 55,
+      "type": "generic",
+      "name": "Costco Pharmacy",
+      "url": "https://www.costco.com/pharmacy",
+      "status": 200,
+      "final_url": "https://rx.costco.com/ecom-landing?rd=home-delivery",
+      "ok": true
+    },
+    {
+      "id": 56,
+      "type": "generic",
+      "name": "RxSpark \u2014 Medication Alternatives",
+      "url": "https://www.rxspark.com",
+      "status": 200,
+      "final_url": "https://www.rxspark.com",
+      "ok": true
+    },
+    {
+      "id": 57,
+      "type": "generic",
+      "name": "ScriptSave WellRx",
+      "url": "https://www.wellrx.com",
+      "status": 403,
+      "final_url": "https://www.wellrx.com",
+      "ok": true
+    },
+    {
+      "id": 58,
+      "type": "generic",
+      "name": "Drugs for Neglected Diseases (DNDi)",
+      "url": "https://dndi.org",
+      "status": 200,
+      "final_url": "https://dndi.org",
+      "ok": true
+    },
+    {
+      "id": 59,
+      "type": "generic",
+      "name": "Medicines for Malaria Venture (MMV)",
+      "url": "https://www.mmv.org",
+      "status": 200,
+      "final_url": "https://www.mmv.org",
+      "ok": true
+    },
+    {
+      "id": 60,
+      "type": "generic",
+      "name": "Inside Rx",
+      "url": "https://www.insiderx.com",
+      "status": 200,
+      "final_url": "https://insiderx.com:443/",
+      "ok": true
+    },
+    {
+      "id": 61,
+      "type": "generic",
+      "name": "Amazon Pharmacy",
+      "url": "https://pharmacy.amazon.com",
+      "status": 200,
+      "final_url": "https://pharmacy.amazon.com",
+      "ok": true
+    },
+    {
+      "id": 70,
+      "type": "alt",
+      "name": "WHO Essential Medicines List",
+      "url": "https://www.who.int/medicines/publications/essentialmedicines/en",
+      "status": 404,
+      "final_url": "https://www.who.int/medicines/publications/essentialmedicines/en",
+      "ok": true
+    },
+    {
+      "id": 71,
+      "type": "alt",
+      "name": "Access to Medicine Foundation",
+      "url": "https://accesstomedicinefoundation.org",
+      "status": 200,
+      "final_url": "https://accesstomedicinefoundation.org",
+      "ok": true
+    },
+    {
+      "id": 72,
+      "type": "alt",
+      "name": "MSF Access Campaign",
+      "url": "https://msfaccess.org",
+      "status": 403,
+      "final_url": "https://msfaccess.org",
+      "ok": true
+    },
+    {
+      "id": 73,
+      "type": "alt",
+      "name": "UNITAID",
+      "url": "https://unitaid.org",
+      "status": 200,
+      "final_url": "https://unitaid.org",
+      "ok": true
+    },
+    {
+      "id": 74,
+      "type": "alt",
+      "name": "Drugs for Neglected Diseases \u2014 Patient Advocacy",
+      "url": "https://dndi.org/advocacy",
+      "status": 200,
+      "final_url": "https://dndi.org/advocacy",
+      "ok": true
+    },
+    {
+      "id": 75,
+      "type": "alt",
+      "name": "IQVIA Institute \u2014 Drug Access Reports",
+      "url": "https://www.iqvia.com/institute",
+      "status": 200,
+      "final_url": "https://www.iqvia.com/insights/the-iqvia-institute",
+      "ok": true
+    },
+    {
+      "id": 80,
+      "type": "state",
+      "name": "Medicare Extra Help (Low Income Subsidy)",
+      "url": "https://www.medicare.gov/basics/costs/help/drug-costs",
+      "status": 200,
+      "final_url": "https://www.medicare.gov/basics/costs/help/drug-costs",
+      "ok": true
+    },
+    {
+      "id": 81,
+      "type": "state",
+      "name": "Medicaid Prescription Drug Coverage",
+      "url": "https://www.medicaid.gov",
+      "status": null,
+      "final_url": "https://www.medicaid.gov",
+      "ok": false,
+      "error": "timeout: The read operation timed out"
+    },
+    {
+      "id": 82,
+      "type": "state",
+      "name": "CHIP \u2014 Children's Health Insurance Program",
+      "url": "https://www.insurekidsnow.gov",
+      "status": 200,
+      "final_url": "https://www.insurekidsnow.gov",
+      "ok": true
+    },
+    {
+      "id": 83,
+      "type": "state",
+      "name": "Ryan White HIV/AIDS Program \u2014 ADAP",
+      "url": "https://hab.hrsa.gov/about-ryan-white-hivaids-program",
+      "status": 403,
+      "final_url": "https://hab.hrsa.gov/about-ryan-white-hivaids-program",
+      "ok": true
+    },
+    {
+      "id": 84,
+      "type": "state",
+      "name": "NJ PAAD \u2014 Pharmaceutical Assistance to Aged & Disabled",
+      "url": "https://nj.gov/humanservices/doas",
+      "status": 200,
+      "final_url": "https://nj.gov/humanservices/doas/",
+      "ok": true
+    },
+    {
+      "id": 85,
+      "type": "state",
+      "name": "Pennsylvania PACE/PACENET",
+      "url": "https://www.aging.pa.gov/aging-services/PACE",
+      "status": 200,
+      "final_url": "https://www.pa.gov/agencies/aging",
+      "ok": true
+    },
+    {
+      "id": 86,
+      "type": "state",
+      "name": "340B Drug Pricing Program",
+      "url": "https://www.hrsa.gov/oas/340b",
+      "status": 403,
+      "final_url": "https://www.hrsa.gov/oas/340b",
+      "ok": true
+    },
+    {
+      "id": 87,
+      "type": "state",
+      "name": "Medicare Savings Programs (MSPs)",
+      "url": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs",
+      "status": 200,
+      "final_url": "https://www.medicare.gov/basics/costs/help/medicare-savings-programs",
+      "ok": true
+    },
+    {
+      "id": 88,
+      "type": "state",
+      "name": "California Medi-Cal Rx",
+      "url": "https://www.dhcs.ca.gov/provgovpart/pharmacy",
+      "status": 200,
+      "final_url": "https://www.dhcs.ca.gov/provgovpart/pharmacy",
+      "ok": true
+    },
+    {
+      "id": 89,
+      "type": "state",
+      "name": "New York Medicaid Rx / EPIC",
+      "url": "https://www.health.ny.gov/health_care/epic",
+      "status": 200,
+      "final_url": "https://www.health.ny.gov/health_care/epic/",
+      "ok": true
+    },
+    {
+      "id": 90,
+      "type": "state",
+      "name": "Texas Medicaid Vendor Drug Program",
+      "url": "https://www.hhs.texas.gov/services/health/medicaid-chip",
+      "status": 403,
+      "final_url": "https://www.hhs.texas.gov/services/health/medicaid-chip",
+      "ok": true
+    },
+    {
+      "id": 91,
+      "type": "state",
+      "name": "Florida Medicaid Pharmacy Program",
+      "url": "https://www.myflfamilies.com/service-programs/access-florida",
+      "status": 404,
+      "final_url": "https://www.myflfamilies.com/service-programs/access-florida",
+      "ok": true
+    },
+    {
+      "id": 92,
+      "type": "state",
+      "name": "Illinois Rx Discount Program",
+      "url": "https://www.illinois.gov/hfs",
+      "status": 200,
+      "final_url": "https://hfs.illinois.gov/",
+      "ok": true
+    },
+    {
+      "id": 93,
+      "type": "state",
+      "name": "Connecticut CONNPACE",
+      "url": "https://portal.ct.gov/DSS/Health-And-Home-Care/CONNPACE",
+      "status": 404,
+      "final_url": "https://portal.ct.gov/DSS/Health-And-Home-Care/CONNPACE",
+      "ok": true
+    },
+    {
+      "id": 100,
+      "type": "emergency",
+      "name": "UNICEF Supply Division",
+      "url": "https://www.unicef.org/supply",
+      "status": 403,
+      "final_url": "https://www.unicef.org/supply",
+      "ok": true
+    },
+    {
+      "id": 101,
+      "type": "emergency",
+      "name": "International Medical Corps (IMC)",
+      "url": "https://internationalmedicalcorps.org",
+      "status": 200,
+      "final_url": "https://internationalmedicalcorps.org",
+      "ok": true
+    },
+    {
+      "id": 102,
+      "type": "emergency",
+      "name": "IDA Foundation \u2014 Essential Medicines",
+      "url": "https://www.idafoundation.org",
+      "status": 200,
+      "final_url": "https://idafoundation.org/",
+      "ok": true
+    },
+    {
+      "id": 103,
+      "type": "emergency",
+      "name": "Project HOPE \u2014 Health Education & Access",
+      "url": "https://www.projecthope.org",
+      "status": 200,
+      "final_url": "https://www.projecthope.org",
+      "ok": true
+    },
+    {
+      "id": 104,
+      "type": "emergency",
+      "name": "Operation Smile \u2014 Cleft Surgery",
+      "url": "https://www.operationsmile.org",
+      "status": 200,
+      "final_url": "https://www.operationsmile.org",
+      "ok": true
+    },
+    {
+      "id": 105,
+      "type": "emergency",
+      "name": "Americares \u2014 Emergency Medicine",
+      "url": "https://www.americares.org",
+      "status": 403,
+      "final_url": "https://www.americares.org",
+      "ok": true
+    },
+    {
+      "id": 106,
+      "type": "emergency",
+      "name": "Heart to Heart International",
+      "url": "https://www.hearttoheart.org",
+      "status": 200,
+      "final_url": "https://www.hearttoheart.org",
+      "ok": true
+    },
+    {
+      "id": 110,
+      "type": "mental",
+      "name": "NAMI HelpLine \u2014 Medication Navigation",
+      "url": "https://www.nami.org/Support-Education/NAMI-HelpLine",
+      "status": 200,
+      "final_url": "https://www.nami.org/nami-helpline/",
+      "ok": true
+    },
+    {
+      "id": 111,
+      "type": "mental",
+      "name": "SAMHSA Treatment Locator",
+      "url": "https://findtreatment.samhsa.gov",
+      "status": 200,
+      "final_url": "https://findtreatment.gov/",
+      "ok": true
+    },
+    {
+      "id": 112,
+      "type": "mental",
+      "name": "Open Path Collective",
+      "url": "https://openpathcollective.org",
+      "status": 200,
+      "final_url": "https://openpathcollective.org",
+      "ok": true
+    },
+    {
+      "id": 113,
+      "type": "mental",
+      "name": "Mental Health America \u2014 Medication Access",
+      "url": "https://www.mhanational.org",
+      "status": 200,
+      "final_url": "https://mhanational.org/",
+      "ok": true
+    },
+    {
+      "id": 114,
+      "type": "mental",
+      "name": "BasicNeeds Global Network",
+      "url": "https://www.basicneedsus.org",
+      "status": 200,
+      "final_url": "https://www.basicneedsus.org",
+      "ok": true
+    },
+    {
+      "id": 115,
+      "type": "mental",
+      "name": "World Federation for Mental Health (WFMH)",
+      "url": "https://wfmh.global",
+      "status": 200,
+      "final_url": "https://wfmh.global",
+      "ok": true
+    },
+    {
+      "id": 116,
+      "type": "mental",
+      "name": "Crisis Text Line",
+      "url": "https://www.crisistextline.org",
+      "status": 200,
+      "final_url": "https://www.crisistextline.org",
+      "ok": true
+    },
+    {
+      "id": 117,
+      "type": "mental",
+      "name": "Therapy Aid Coalition",
+      "url": "https://therapyaid.org",
+      "status": 200,
+      "final_url": "https://www.therapyaid.org/",
+      "ok": true
+    },
+    {
+      "id": 118,
+      "type": "clinic",
+      "name": "Carelon Health \u2014 Chronic Care Clinics",
+      "url": "https://www.carelon.com",
+      "status": 200,
+      "final_url": "https://www.carelon.com",
+      "ok": true
+    },
+    {
+      "id": 119,
+      "type": "clinic",
+      "name": "Virginia Garcia Memorial Health Center",
+      "url": "https://www.virginiagarcia.org",
+      "status": 200,
+      "final_url": "https://virginiagarcia.org/",
+      "ok": true
+    },
+    {
+      "id": 120,
+      "type": "clinic",
+      "name": "Volunteers in Medicine (VIM)",
+      "url": "https://www.vim-alliance.org",
+      "status": null,
+      "final_url": "https://www.vim-alliance.org",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "id": 122,
+      "type": "clinic",
+      "name": "Medical Missions for Children",
+      "url": "https://mmissions.org",
+      "status": 200,
+      "final_url": "https://disperindagntt.com/",
+      "ok": true
+    },
+    {
+      "id": 123,
+      "type": "clinic",
+      "name": "Students Run Clinics Network (SRCN)",
+      "url": "https://www.studentrunfreeclinics.org",
+      "status": 200,
+      "final_url": "https://www.studentrunfreeclinics.org",
+      "ok": true
+    },
+    {
+      "id": 124,
+      "type": "clinic",
+      "name": "Mercy Ships",
+      "url": "https://www.mercyships.org",
+      "status": 200,
+      "final_url": "https://www.mercyships.org",
+      "ok": true
+    },
+    {
+      "id": 125,
+      "type": "clinic",
+      "name": "Floating Doctors",
+      "url": "https://www.floatingdoctors.com",
+      "status": 200,
+      "final_url": "https://floatingdoctors.com/",
+      "ok": true
+    },
+    {
+      "id": 126,
+      "type": "pharma",
+      "name": "UCB Cares",
+      "url": "https://www.ucb.com/our-patients/Patient-Support-Programs",
+      "status": null,
+      "final_url": "https://www.ucb.com/our-patients/Patient-Support-Programs",
+      "ok": false,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1129)>"
+    },
+    {
+      "id": 127,
+      "type": "pharma",
+      "name": "Vertex Patient Support",
+      "url": "https://www.vrtxpatientsupport.com",
+      "status": null,
+      "final_url": "https://www.vrtxpatientsupport.com",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "id": 128,
+      "type": "pharma",
+      "name": "Regeneron Cares",
+      "url": "https://www.regeneroncares.com",
+      "status": null,
+      "final_url": "https://www.regeneroncares.com",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "id": 129,
+      "type": "pharma",
+      "name": "Alexion OneSource",
+      "url": "https://www.alexiononesource.com",
+      "status": 200,
+      "final_url": "https://alexiononesource.com/",
+      "ok": true
+    },
+    {
+      "id": 130,
+      "type": "pharma",
+      "name": "Horizon Therapeutics Patient Assistance",
+      "url": "https://www.horizontherapeutics.com/patient-support",
+      "status": 200,
+      "final_url": "https://www.amgen.com/",
+      "ok": true
+    },
+    {
+      "id": 132,
+      "type": "pharma",
+      "name": "HealthWell Foundation",
+      "url": "https://www.healthwellfoundation.org",
+      "status": 200,
+      "final_url": "https://www.healthwellfoundation.org",
+      "ok": true
+    },
+    {
+      "id": 133,
+      "type": "pharma",
+      "name": "Lundbeck Patient Assistance",
+      "url": "https://www.lundbeck.com/us/patient-assistance",
+      "status": 404,
+      "final_url": "https://www.lundbeck.com/us/patient-assistance",
+      "ok": true
+    },
+    {
+      "id": 134,
+      "type": "generic",
+      "name": "Honeybee Health",
+      "url": "https://honeybeehealth.com",
+      "status": 200,
+      "final_url": "https://honeybeehealth.com",
+      "ok": true
+    },
+    {
+      "id": 135,
+      "type": "generic",
+      "name": "Ro Pharmacy",
+      "url": "https://ro.co",
+      "status": 200,
+      "final_url": "https://ro.co",
+      "ok": true
+    },
+    {
+      "id": 136,
+      "type": "generic",
+      "name": "Hims & Hers Pharmacy",
+      "url": "https://www.forhims.com",
+      "status": 403,
+      "final_url": "https://www.hims.com/",
+      "ok": true
+    },
+    {
+      "id": 137,
+      "type": "generic",
+      "name": "Marley Drug Pharmacy",
+      "url": "https://www.marleydrug.com",
+      "status": 429,
+      "final_url": "https://www.marleydrug.com",
+      "ok": true
+    },
+    {
+      "id": 138,
+      "type": "generic",
+      "name": "Target / CVS Pharmacy Generics",
+      "url": "https://www.cvs.com",
+      "status": 200,
+      "final_url": "https://www.cvs.com",
+      "ok": true
+    },
+    {
+      "id": 139,
+      "type": "generic",
+      "name": "Kroger Rx Savings Club",
+      "url": "https://www.kroger.com/rx",
+      "status": null,
+      "final_url": "https://www.kroger.com/rx",
+      "ok": false,
+      "error": "timeout: The read operation timed out"
+    },
+    {
+      "id": 140,
+      "type": "generic",
+      "name": "Publix Free Antibiotics Program",
+      "url": "https://www.publix.com/pharmacy",
+      "status": 200,
+      "final_url": "https://www.publix.com/pharmacy",
+      "ok": true
+    },
+    {
+      "id": 141,
+      "type": "generic",
+      "name": "OptimizeRx \u2014 Patient Savings Hub",
+      "url": "https://www.optimizerx.com",
+      "status": 200,
+      "final_url": "https://www.optimizerx.com",
+      "ok": true
+    },
+    {
+      "id": 142,
+      "type": "generic",
+      "name": "PEPFAR \u2014 HIV Treatment Access",
+      "url": "https://www.state.gov/pepfar",
+      "status": 200,
+      "final_url": "https://www.state.gov/pepfar",
+      "ok": true
+    },
+    {
+      "id": 143,
+      "type": "generic",
+      "name": "Stop TB Partnership",
+      "url": "https://www.stoptb.org",
+      "status": null,
+      "final_url": "https://www.stoptb.org",
+      "ok": false,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1129)>"
+    },
+    {
+      "id": 144,
+      "type": "alt",
+      "name": "M\u00e9decins du Monde (MdM)",
+      "url": "https://www.medecinsdumonde.org",
+      "status": 200,
+      "final_url": "https://www.medecinsdumonde.org",
+      "ok": true
+    },
+    {
+      "id": 145,
+      "type": "alt",
+      "name": "Knowledge Ecology International (KEI)",
+      "url": "https://www.keionline.org",
+      "status": 200,
+      "final_url": "https://www.keionline.org",
+      "ok": true
+    },
+    {
+      "id": 146,
+      "type": "alt",
+      "name": "Prescription Drug Importation Programs",
+      "url": "https://www.hhs.gov/sites/default/files/canadian-drug-importation-final-rule.pdf",
+      "status": 404,
+      "final_url": "https://www.hhs.gov/sites/default/files/canadian-drug-importation-final-rule.pdf",
+      "ok": true
+    },
+    {
+      "id": 147,
+      "type": "alt",
+      "name": "Generic Drug User Fee Act (GDUFA) Resources",
+      "url": "https://www.fda.gov/drugs/generic-drugs",
+      "status": 404,
+      "final_url": "https://www.fda.gov/drugs/generic-drugs",
+      "ok": true
+    },
+    {
+      "id": 148,
+      "type": "alt",
+      "name": "Global Health Observatory (WHO GHO)",
+      "url": "https://www.who.int/data/gho",
+      "status": 200,
+      "final_url": "https://www.who.int/data/gho",
+      "ok": true
+    },
+    {
+      "id": 149,
+      "type": "alt",
+      "name": "Compulsory Licensing Navigator",
+      "url": "https://www.msfaccess.org/compulsory-licensing",
+      "status": 403,
+      "final_url": "https://msfaccess.org/compulsory-licensing",
+      "ok": true
+    },
+    {
+      "id": 150,
+      "type": "alt",
+      "name": "I-MAK \u2014 Initiative for Medicines, Access & Knowledge",
+      "url": "https://www.i-mak.org",
+      "status": 200,
+      "final_url": "https://www.i-mak.org",
+      "ok": true
+    },
+    {
+      "id": 151,
+      "type": "state",
+      "name": "Maryland Pharmacy Assistance Program (MPAP)",
+      "url": "https://mmcp.health.maryland.gov",
+      "status": 200,
+      "final_url": "https://health.maryland.gov/mmcp/Pages/home.aspx",
+      "ok": true
+    },
+    {
+      "id": 152,
+      "type": "state",
+      "name": "Washington Apple Health (Medicaid)",
+      "url": "https://www.hca.wa.gov/apple-health",
+      "status": 200,
+      "final_url": "https://www.hca.wa.gov/free-or-low-cost-health-care/i-need-medical-dental-or-vision-care",
+      "ok": true
+    },
+    {
+      "id": 153,
+      "type": "state",
+      "name": "Minnesota Senior Drug Program",
+      "url": "https://mn.gov/dhs/minnesota-senior-drug-program",
+      "status": 200,
+      "final_url": "http://validate.perfdrive.com/d5bd5333eafe8b0ccd6023ba818d1aa6/?ssa=778e27de-abca-466a-92e8-e23b5b65d9e2&ssb=47343265013&ssc=https%3A%2F%2Fmn.gov%2Fdhs%2Fminnesota-senior-drug-program&ssi=a48662a4-bf56-4dc2-951a-4e4c5618cf21&ssk=support@shieldsquare.com&ssm=03914489148610641108609579169681&ssn=28723b14262f32e219e3b73230319a775fbdee70230c-2cc9-4fd1-9fb4f9&sso=953e217d-d4f32e6cb9e5162c4c4fe8eec583af43a00dc5ccfcde147a&ssp=87864965821774867737177488652841531&ssq=52173850405909834864504059726197684959651&ssr=MTA0LjE3Mi41MC4xOTI=&sst=Mozilla/5.0%20(Windows%20NT%2010.0;%20Win64;%20x64)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/123.0.0.0%20Safari/537.36&ssu=&ssv=&ssw=&ssx=W10=",
+      "ok": true
+    },
+    {
+      "id": 154,
+      "type": "state",
+      "name": "Colorado Prescription Drug Assistance Program",
+      "url": "https://cdphe.colorado.gov",
+      "status": 200,
+      "final_url": "https://cdphe.colorado.gov",
+      "ok": true
+    },
+    {
+      "id": 155,
+      "type": "state",
+      "name": "Massachusetts Drug Benefit Program",
+      "url": "https://www.mass.gov/how-to/apply-for-prescription-advantage",
+      "status": 403,
+      "final_url": "https://www.mass.gov/how-to/apply-for-prescription-advantage",
+      "ok": true
+    },
+    {
+      "id": 156,
+      "type": "state",
+      "name": "Ohio Best Rx",
+      "url": "https://medicaid.ohio.gov",
+      "status": 200,
+      "final_url": "https://medicaid.ohio.gov",
+      "ok": true
+    },
+    {
+      "id": 157,
+      "type": "state",
+      "name": "Arizona AHCCCS Pharmacy Program",
+      "url": "https://www.azahcccs.gov",
+      "status": 200,
+      "final_url": "https://www.azahcccs.gov",
+      "ok": true
+    },
+    {
+      "id": 158,
+      "type": "state",
+      "name": "Georgia Medicaid Pharmacy Benefits",
+      "url": "https://medicaid.georgia.gov",
+      "status": 200,
+      "final_url": "https://medicaid.georgia.gov",
+      "ok": true
+    },
+    {
+      "id": 159,
+      "type": "state",
+      "name": "Michigan Pharmaceutical Assistance Program",
+      "url": "https://www.michigan.gov/mdhhs",
+      "status": 200,
+      "final_url": "https://www.michigan.gov/mdhhs",
+      "ok": true
+    },
+    {
+      "id": 160,
+      "type": "state",
+      "name": "Texas 211 \u2014 Prescription Assistance Navigator",
+      "url": "https://www.211texas.org",
+      "status": 200,
+      "final_url": "https://www.211texas.org",
+      "ok": true
+    },
+    {
+      "id": 161,
+      "type": "emergency",
+      "name": "Global Fund \u2014 HIV, TB & Malaria",
+      "url": "https://www.theglobalfund.org",
+      "status": 200,
+      "final_url": "https://www.theglobalfund.org/en/",
+      "ok": true
+    },
+    {
+      "id": 162,
+      "type": "emergency",
+      "name": "International Federation of Red Cross (IFRC)",
+      "url": "https://www.ifrc.org",
+      "status": 403,
+      "final_url": "https://www.ifrc.org",
+      "ok": true
+    },
+    {
+      "id": 163,
+      "type": "emergency",
+      "name": "Samaritan's Purse \u2014 Medical Missions",
+      "url": "https://www.samaritanspurse.org",
+      "status": 200,
+      "final_url": "https://www.samaritanspurse.org",
+      "ok": true
+    },
+    {
+      "id": 164,
+      "type": "emergency",
+      "name": "M\u00e9decins Sans Fronti\u00e8res (MSF) Supply",
+      "url": "https://www.msf.org/access",
+      "status": 403,
+      "final_url": "https://www.msf.org/access",
+      "ok": true
+    },
+    {
+      "id": 165,
+      "type": "emergency",
+      "name": "WHO Emergency Use Listing (EUL)",
+      "url": "https://www.who.int/teams/regulation-prequalification/eul",
+      "status": 200,
+      "final_url": "https://www.who.int/teams/regulation-prequalification/eul",
+      "ok": true
+    },
+    {
+      "id": 166,
+      "type": "emergency",
+      "name": "MAP International",
+      "url": "https://www.map.org",
+      "status": 200,
+      "final_url": "https://www.map.org",
+      "ok": true
+    },
+    {
+      "id": 167,
+      "type": "emergency",
+      "name": "CARE International \u2014 Health in Emergencies",
+      "url": "https://www.care.org",
+      "status": 200,
+      "final_url": "https://www.care.org",
+      "ok": true
+    },
+    {
+      "id": 168,
+      "type": "emergency",
+      "name": "National Alliance of Mental Illness (NAMI) Crisis Line",
+      "url": "https://www.nami.org/help",
+      "status": 200,
+      "final_url": "https://www.nami.org/nami-helpline/",
+      "ok": true
+    },
+    {
+      "id": 169,
+      "type": "emergency",
+      "name": "Matthew 25: Ministries",
+      "url": "https://m25m.org",
+      "status": 200,
+      "final_url": "https://m25m.org",
+      "ok": true
+    },
+    {
+      "id": 170,
+      "type": "mental",
+      "name": "Mental Health Services Act (MHSA) \u2014 California",
+      "url": "https://www.dhcs.ca.gov/services/MH",
+      "status": 200,
+      "final_url": "https://www.dhcs.ca.gov/services/MH",
+      "ok": true
+    },
+    {
+      "id": 171,
+      "type": "mental",
+      "name": "Psych Hub",
+      "url": "https://psychhub.com",
+      "status": 200,
+      "final_url": "https://psychhub.com",
+      "ok": true
+    },
+    {
+      "id": 172,
+      "type": "mental",
+      "name": "Fountain House",
+      "url": "https://fountainhouse.org",
+      "status": 200,
+      "final_url": "https://fountainhouse.org",
+      "ok": true
+    },
+    {
+      "id": 173,
+      "type": "mental",
+      "name": "International Association for Suicide Prevention",
+      "url": "https://www.iasp.info/resources/Crisis_Centres",
+      "status": 200,
+      "final_url": "https://www.iasp.info/",
+      "ok": true
+    },
+    {
+      "id": 174,
+      "type": "mental",
+      "name": "Headspace Access Programs",
+      "url": "https://www.headspace.com/access",
+      "status": 404,
+      "final_url": "https://www.headspace.com/access",
+      "ok": true
+    },
+    {
+      "id": 175,
+      "type": "mental",
+      "name": "7 Cups \u2014 Online Emotional Support",
+      "url": "https://www.7cups.com",
+      "status": 200,
+      "final_url": "https://www.7cups.com",
+      "ok": true
+    },
+    {
+      "id": 176,
+      "type": "mental",
+      "name": "iPrevail",
+      "url": "https://www.iprevail.com",
+      "status": 200,
+      "final_url": "https://www.iprevail.com",
+      "ok": true
+    },
+    {
+      "id": 177,
+      "type": "mental",
+      "name": "LGBTQ+ National Help Center",
+      "url": "https://www.glbthotline.org",
+      "status": null,
+      "final_url": "https://www.glbthotline.org",
+      "ok": false,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.glbthotline.org'. (_ssl.c:1129)>"
+    },
+    {
+      "id": 178,
+      "type": "clinic",
+      "name": "Church Health \u2014 Free Clinics",
+      "url": "https://churchhealth.org",
+      "status": 200,
+      "final_url": "https://churchhealth.org",
+      "ok": true
+    },
+    {
+      "id": 179,
+      "type": "pharma",
+      "name": "National Organization for Rare Disorders (NORD)",
+      "url": "https://rarediseases.org/patient-assistance-programs",
+      "status": 200,
+      "final_url": "https://rarediseases.org/patient-assistance-programs/",
+      "ok": true
+    },
+    {
+      "id": 180,
+      "type": "generic",
+      "name": "Meijer Free Prescription Program",
+      "url": "https://www.meijer.com/pharmacy",
+      "status": 403,
+      "final_url": "https://www.meijer.com/pharmacy",
+      "ok": true
+    },
+    {
+      "id": 181,
+      "type": "state",
+      "name": "Vermont Chronic Disease Initiative (VCDI)",
+      "url": "https://www.healthvermont.gov",
+      "status": 200,
+      "final_url": "https://www.healthvermont.gov",
+      "ok": true
+    },
+    {
+      "id": 182,
+      "type": "emergency",
+      "name": "Catholic Medical Mission Board (CMMB)",
+      "url": "https://cmmb.org",
+      "status": 200,
+      "final_url": "https://cmmb.org",
+      "ok": true
+    },
+    {
+      "id": 183,
+      "type": "mental",
+      "name": "Steve Fund \u2014 Multicultural Mental Health",
+      "url": "https://www.stevefund.org",
+      "status": 200,
+      "final_url": "https://stevefund.org/",
+      "ok": true
+    },
+    {
+      "id": 184,
+      "type": "pharma",
+      "name": "Bayer Cares Foundation",
+      "url": "https://www.bayer.com/en/us/patient-assistance",
+      "status": 403,
+      "final_url": "https://www.bayer.com/en/us/patient-assistance",
+      "ok": true
+    },
+    {
+      "id": 185,
+      "type": "generic",
+      "name": "Prescription Assistance for Native Americans",
+      "url": "https://www.ihs.gov/pharmacy",
+      "status": 200,
+      "final_url": "https://www.ihs.gov/pharmacy/",
+      "ok": true
+    },
+    {
+      "id": 186,
+      "type": "clinic",
+      "name": "Planned Parenthood \u2014 Low-cost Reproductive Health",
+      "url": "https://www.plannedparenthood.org",
+      "status": 200,
+      "final_url": "https://www.plannedparenthood.org",
+      "ok": true
+    },
+    {
+      "id": 187,
+      "type": "pharma",
+      "name": "Incyte Cares",
+      "url": "https://www.incytecares.com",
+      "status": 200,
+      "final_url": "https://www.incytecares.com",
+      "ok": true
+    },
+    {
+      "id": 188,
+      "type": "alt",
+      "name": "Pharmaceutical Research & Manufacturers of America (PhRMA) \u2014 Patient Resources",
+      "url": "https://www.phrma.org/patient-resources",
+      "status": 404,
+      "final_url": "https://www.phrma.org/patient-resources",
+      "ok": true
+    },
+    {
+      "id": 189,
+      "type": "state",
+      "name": "Wisconsin SeniorCare Program",
+      "url": "https://www.dhs.wisconsin.gov/seniorcare",
+      "status": 200,
+      "final_url": "https://www.dhs.wisconsin.gov/seniorcare/index.htm",
+      "ok": true
+    },
+    {
+      "id": 191,
+      "type": "clinic",
+      "name": "Shriners Hospitals for Children",
+      "url": "https://www.shrinerschildrens.org",
+      "status": 200,
+      "final_url": "https://www.shrinerschildrens.org/en",
+      "ok": true
+    },
+    {
+      "id": 192,
+      "type": "pharma",
+      "name": "Exelixis Beacon of Hope",
+      "url": "https://beaconofhope.exelixis.com",
+      "status": null,
+      "final_url": "https://beaconofhope.exelixis.com",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "id": 193,
+      "type": "mental",
+      "name": "Trevor Project \u2014 Crisis Support",
+      "url": "https://www.thetrevorproject.org",
+      "status": 200,
+      "final_url": "https://www.thetrevorproject.org",
+      "ok": true
+    },
+    {
+      "id": 194,
+      "type": "generic",
+      "name": "Optum Perks (formerly SearchRx)",
+      "url": "https://www.optumperks.com",
+      "status": 200,
+      "final_url": "https://perks.optum.com/",
+      "ok": true
+    },
+    {
+      "id": 195,
+      "type": "alt",
+      "name": "Cochrane \u2014 Evidence-Based Medicine Reviews",
+      "url": "https://www.cochranelibrary.com",
+      "status": 412,
+      "final_url": "https://www.cochranelibrary.com/?cookiesEnabled",
+      "ok": true
+    },
+    {
+      "id": 197,
+      "type": "clinic",
+      "name": "Haitian Health Foundation",
+      "url": "https://haitianhealthfoundation.org",
+      "status": 200,
+      "final_url": "https://www.haitianhealthfoundation.org/",
+      "ok": true
+    },
+    {
+      "id": 198,
+      "type": "state",
+      "name": "Louisiana Medicaid Pharmacy Program",
+      "url": "https://www.medicaid.la.gov",
+      "status": null,
+      "final_url": "https://www.medicaid.la.gov",
+      "ok": false,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.medicaid.la.gov'. (_ssl.c:1129)>"
+    },
+    {
+      "id": 200,
+      "type": "emergency",
+      "name": "Rotary International \u2014 Vaccines & Medicine Access",
+      "url": "https://www.rotary.org/en/our-causes/disease-prevention",
+      "status": 404,
+      "final_url": "https://www.rotary.org/en/our-causes/disease-prevention",
+      "ok": true
+    }
+  ]
+}
